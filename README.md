@@ -1,6 +1,6 @@
 # Optimal Regularity for Stationary Weak Solutions of Singular MEMS Equations
 
-[Download the manuscript (PDF, 34 pages)](./MEMS-Optimal-Regularity.pdf?raw=true) · [Preview on GitHub](./MEMS-Optimal-Regularity.pdf)
+[Download the manuscript (PDF, 34 pages)](./MEMS-Optimal-Regularity.pdf?raw=true)
 
 > We plan to post a revised version on arXiv with a more detailed account of the main ideas and the key steps in the proofs.
 
